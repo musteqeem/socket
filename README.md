@@ -19,7 +19,7 @@
 </div>
 
 > [!IMPORTANT]
-> **XADON** is a community fork maintained by **Musteqeem**. It is NOT an official WhatsApp or Baileys release.
+> **XADON** is a community fork maintained by **Musteqeem(Future scientist)**. It is NOT an official WhatsApp or Baileys release.
 > Upstream: https://github.com/WhiskeySockets/Baileys
 > Please keep upstream credits. See [ATTRIBUTION.md](./ATTRIBUTION.md) and [NOTICE.md](./NOTICE.md).
 
