@@ -1,0 +1,11 @@
+export declare const XADON_VERSION: string;
+export declare const XADON_TAGLINE: string;
+export declare const XADON_THEMES: Record<string, { name: string; footer: string; headerColor: string; accent: string }>;
+export declare function xadonTheme(name?: string): { name: string; footer: string; headerColor: string; accent: string };
+export declare function themedFooter(themeName?: string, custom?: string): string;
+export declare function normalizeUserJid(sockOrUserOrJid: any): string | null;
+export declare function withRelayFlags(content: any, flags?: { isSecret?: boolean; isProtected?: boolean; me?: boolean }): { content: any; options: any };
+export declare function sendInlineWebUI(sock: any, jid: string, html: string, opts?: any): Promise<any>;
+export declare function hdProfileOptions(opts?: { full?: boolean; width?: number; height?: number; quality?: number }): { full: boolean; width: number; height: number; quality: number };
+declare const _default: any;
+export default _default;
