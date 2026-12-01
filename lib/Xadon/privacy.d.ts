@@ -1,0 +1,11 @@
+import type { WASocket } from '../Types/Socket.js';
+export type PrivacyValue = 'all' | 'contacts' | 'contact_blacklist' | 'none';
+export declare function getPrivacySettings(sock: WASocket, force?: boolean): Promise<any>;
+export declare function setPrivacyBulk(sock: WASocket, opts?: { last?: PrivacyValue; online?: PrivacyValue; profile?: PrivacyValue; status?: PrivacyValue; readreceipts?: 'all' | 'none'; groupadd?: PrivacyValue; messages?: PrivacyValue; calladd?: PrivacyValue }): Promise<Record<string, PrivacyValue>>;
+export declare function enableMaxPrivacy(sock: WASocket): Promise<Record<string, PrivacyValue>>;
+export declare function setProfileNameStatus(sock: WASocket, opts?: { name?: string; status?: string }): Promise<{ name?: string; status?: string }>;
+export declare function blockJid(sock: WASocket, jid: string): Promise<void>;
+export declare function unblockJid(sock: WASocket, jid: string): Promise<void>;
+export declare function getBlocklist(sock: WASocket): Promise<string[]>;
+declare const _default: { getPrivacySettings: typeof getPrivacySettings; setPrivacyBulk: typeof setPrivacyBulk; enableMaxPrivacy: typeof enableMaxPrivacy; setProfileNameStatus: typeof setProfileNameStatus; blockJid: typeof blockJid; unblockJid: typeof unblockJid; getBlocklist: typeof getBlocklist; };
+export default _default;
