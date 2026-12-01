@@ -1,0 +1,58 @@
+# === XADON / Baileys - NEVER commit sessions & secrets ===
+session/
+sessions/
+auth_info/
+auth/
+*creds.json
+*auth*.json
+*.session
+*.session.json
+qrcode/
+qr.png
+single_auth.json
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node / Yarn / Build
+node_modules/
+.pnp.*
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+dist/
+build/
+coverage/
+.nyc_output/
+*.tgz
+
+# Test artifacts
+test-output/
+bot-session/
+tmp/
+temp/
+*.sqlite
+*.sqlite3
+*.db
