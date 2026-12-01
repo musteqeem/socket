@@ -1,0 +1,13 @@
+import type { WASocket } from '../Types/Socket.js';
+export declare function getJoinRequests(sock: WASocket, jid: string): Promise<any[]>;
+export declare function approveJoinRequests(sock: WASocket, groupJid: string, participants?: string[]): Promise<{ approved: string[] }>;
+export declare function rejectJoinRequests(sock: WASocket, groupJid: string, participants?: string[]): Promise<{ rejected: string[] }>;
+export declare function setJoinApproval(sock: WASocket, groupJid: string, on?: boolean): Promise<void>;
+export declare function setMemberAddMode(sock: WASocket, groupJid: string, allMembersCanAdd?: boolean): Promise<void>;
+export declare function lockGroup(sock: WASocket, groupJid: string): Promise<{ locked: boolean }>;
+export declare function unlockGroup(sock: WASocket, groupJid: string): Promise<{ locked: boolean }>;
+export declare function setEphemeralHours(sock: WASocket, groupJid: string, hours?: number): Promise<{ ephemeralExpiration: number }>;
+export declare function getGroupInviteLink(sock: WASocket, groupJid: string): Promise<{ code: string; link: string }>;
+export declare function refreshInviteLink(sock: WASocket, groupJid: string): Promise<{ code: string; link: string }>;
+declare const _default: { getJoinRequests: typeof getJoinRequests; approveJoinRequests: typeof approveJoinRequests; rejectJoinRequests: typeof rejectJoinRequests; setJoinApproval: typeof setJoinApproval; setMemberAddMode: typeof setMemberAddMode; lockGroup: typeof lockGroup; unlockGroup: typeof unlockGroup; setEphemeralHours: typeof setEphemeralHours; getGroupInviteLink: typeof getGroupInviteLink; refreshInviteLink: typeof refreshInviteLink; };
+export default _default;
