@@ -48,7 +48,7 @@
   },
   "homepage": "https://www.npmjs.com/package/xadon",
   "dependencies": {
-    "@itsliaaa/starforge": "0.2.1",
+    "@itsliaaa/starforge": "0.3.2",
     "whatsapp-rust-bridge": "0.5.5"
   },
   "peerDependencies": {
